@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleccionar Perfil - Mi Vida online</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+            max-width: 360px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .btn-rol {
+            width: 100%;
+            padding: 18px 40px;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 12px 0;
+            cursor: pointer;
+            border-radius: 10px;
+            border: 1px solid #007bff;
+            background: white;
+            color: #000000;
+            transition: all 0.3s ease;
+        }
+        .btn-rol:hover {
+            background: #007bff;
+            color: white;
+            box-shadow: 0px 0px 18px rgba(0, 123, 255, 0.7);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <button type="button" class="btn-rol" onclick="irAMedico()">Soy Médico</button>
+        <button type="button" class="btn-rol" onclick="irAPaciente()">Soy Paciente</button>
+    </div>
+
+    <script>
+        function irAMedico() {
+            localStorage.setItem("mivida_rol_seleccionado", "medico");
+            window.location.href = "aquí va enlace";
+        }
+
+        function irAPaciente() {
+            localStorage.setItem("mivida_rol_seleccionado", "paciente");
+            window.location.href = "aquí va enlace";
+        }
+    </script>
+
+</body>
+</html>
